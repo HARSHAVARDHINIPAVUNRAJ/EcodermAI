@@ -1,0 +1,2 @@
+# Place your trained model file here: ecoderm_efficientnetb3.h5
+# Train with: python ml/train_model.py --data_dir /path/to/dataset

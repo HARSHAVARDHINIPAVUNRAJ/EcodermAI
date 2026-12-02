@@ -1,0 +1,68 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Android
+android/.gradle/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+android/**/google-services.json
+*.apk
+*.aab
+
+# iOS
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/GoogleService-Info.plist
+*.ipa
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase-credentials.json
+
+# Environment
+.env
+backend/.env
+*.env.local
+
+# Python
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/**/*.pyc
+backend/venv/
+backend/.venv/
+backend/*.egg-info/
+
+# ML Models (too large for git)
+backend/ml/models/*.h5
+backend/ml/models/*.tflite
+backend/ml/models/*.pb
+
+# IDE
+.idea/
+.vscode/*.log
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test coverage
+coverage/
