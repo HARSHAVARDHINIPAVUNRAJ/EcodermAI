@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "EcoDerm AI (Debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "args": ["--dart-define=ENV=development"]
+    },
+    {
+      "name": "EcoDerm AI (Profile)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "EcoDerm AI (Release)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "release"
+    },
+    {
+      "name": "Backend (FastAPI)",
+      "request": "launch",
+      "type": "python",
+      "program": "backend/main.py",
+      "args": [],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/backend"
+      },
+      "cwd": "${workspaceFolder}/backend"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Full Stack (Flutter + FastAPI)",
+      "configurations": ["EcoDerm AI (Debug)", "Backend (FastAPI)"]
+    }
+  ]
+}

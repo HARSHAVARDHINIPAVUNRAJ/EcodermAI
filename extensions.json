@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "Dart-Code.dart-code",
+    "Dart-Code.flutter",
+    "ms-python.python",
+    "ms-python.black-formatter",
+    "ms-python.pylint",
+    "tamasfe.even-better-toml",
+    "usernamehw.errorlens",
+    "streetsidesoftware.code-spell-checker",
+    "pkief.material-icon-theme",
+    "eamodio.gitlens"
+  ]
+}
